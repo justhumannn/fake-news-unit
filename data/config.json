@@ -10,8 +10,8 @@
     { "min": 0, "name": "수습 수사관", "msg": "헤드라인보다 자료를 먼저 보세요. 기사와 통계, 인터뷰를 서로 맞춰 보는 것이 수사의 시작입니다." }
   ],
   "form": {
-    "url": "",
-    "codeEntry": "",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScm7MC-Mj8YwTubunA5DIM7HrQzdVei6l5JWeMeN5WREk_8Sg/viewform",
+    "codeEntry": "2036288566",
     "notice": "학번과 이름은 이 웹사이트에 저장되지 않습니다. 아래 버튼으로 Google Form을 열어 완료 코드와 함께 제출하세요."
   },
   "codeSalt": "library-week-2026"
